@@ -1,6 +1,7 @@
 # ==========================================
 # Python
 # ==========================================
+
 __pycache__/
 *.py[cod]
 *$py.class
@@ -9,6 +10,7 @@ __pycache__/
 # ==========================================
 # Virtual Environments
 # ==========================================
+
 venv/
 env/
 ENV/
@@ -17,11 +19,13 @@ ENV/
 # ==========================================
 # Jupyter Notebook
 # ==========================================
+
 .ipynb_checkpoints/
 
 # ==========================================
 # IDEs
 # ==========================================
+
 .vscode/
 .idea/
 *.swp
@@ -30,49 +34,28 @@ ENV/
 # ==========================================
 # OS Files
 # ==========================================
+
 .DS_Store
 Thumbs.db
 
 # ==========================================
 # Environment Variables
 # ==========================================
+
 .env
 .env.*
 
 # ==========================================
 # Logs
 # ==========================================
+
 logs/
 *.log
 
 # ==========================================
-# Model Files
-# ==========================================
-models/
-checkpoints/
-saved_models/
-*.pkl
-*.joblib
-*.h5
-*.keras
-*.pt
-*.pth
-*.onnx
-
-# ==========================================
-# Training Outputs
-# ==========================================
-outputs/
-results/
-predictions/
-reports/
-runs/
-tensorboard/
-lightning_logs/
-
-# ==========================================
 # Cache
 # ==========================================
+
 .cache/
 .pytest_cache/
 .mypy_cache/
@@ -83,15 +66,28 @@ htmlcov/
 # ==========================================
 # Build Files
 # ==========================================
+
 build/
 dist/
 *.egg-info/
 
 # ==========================================
-# Data
-# Uncomment these if datasets are large and
-# should NOT be pushed to GitHub.
+# Training Outputs
 # ==========================================
+
+# Ignore temporary/generated training outputs
+outputs/
+results/
+predictions/
+runs/
+tensorboard/
+lightning_logs/
+
+# ==========================================
+# Data
+# Uncomment ONLY if datasets are too large
+# ==========================================
+
 # data/
 # datasets/
 # *.csv
@@ -102,14 +98,14 @@ dist/
 # ==========================================
 # Images & Figures Generated During Training
 # ==========================================
+
 figures/
 plots/
-*.png
-*.jpg
 
 # ==========================================
 # Temporary Files
 # ==========================================
+
 tmp/
 temp/
 *.tmp
@@ -117,6 +113,7 @@ temp/
 # ==========================================
 # Secrets
 # ==========================================
+
 secrets/
 credentials.json
 config_local.py
